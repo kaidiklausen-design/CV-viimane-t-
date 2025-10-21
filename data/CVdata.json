@@ -1,0 +1,71 @@
+{
+  "firstName": "Mari",
+  "lastName": "Maasikas",
+  "age": 30,
+  "about me": "I am currently pursuing a Bachelor's degree in Information Governance and Information Management at Tallinn University of Applied Sciences. I am a dedicated and detail-oriented person, but at the same time I always strive to see the bigger picture. I take great pride in my sense of responsibility, consistency, and willingness to learn. Whether supporting daily operations or managing internal documentation, I bring a proactive mindset and long-term perspective to everything I do.",
+
+  "contact": {
+    "email": "email@example.com",
+    "phone": "+372 5555 0000",
+    "address": "Kuuse 1-2, Paide, Järvamaa, Estonia"
+  },
+
+  "skills": [
+    "Strong organizational and time management skills",
+    "Accuracy and attention to detail",
+    "Ability to work both independently and in a team",
+    "Positive and responsible work attitude",
+    "Fast learner with adaptability to new tasks",
+    "Process-oriented mindset and systematic approach"
+  ],
+
+  "education": [
+    {
+      "institution": "TTK University of Applied Sciences",
+      "program": "Information Governance and Information Systems Management",
+      "period": "Sept. 2024 – Present"
+    },
+    {
+      "institution": "Olustvere Service and Rural Economics School",
+      "program": "Secretary",
+      "period": "Sept. 2023 – Jun. 2024"
+    }
+  ],
+
+  "languages": ["English", "Russian", "Finnish"],
+
+  "workExperience": [
+    {
+      "period": "2021–2025",
+      "company": "Company X",
+      "role": "Accountant / Assistant Manager"
+    },
+    {
+      "period": "2018–2021",
+      "company": "Company Y",
+      "role": "Customer Service Representative"
+    },
+    {
+      "period": "2018",
+      "company": "Company Z",
+      "role": "Packer (Seasonal Work)"
+    }
+  ],
+
+  "professionalDevelopment": [
+    {
+      "year": 2018,
+      "description": "Practical training for small business entrepreneurs in the accounting software Merit Aktiva and Merit Palk"
+    },
+    {
+      "year": 2014,
+      "description": "Basic course in accounting, working with accounting software"
+    }
+  ],
+
+  "socialMedia": {
+    "linkedin": "#",
+    "facebook": "#",
+    "instagram": "#"
+  }
+}
